@@ -2,12 +2,12 @@ When adding a question for voting, the address of the contract is set, to which 
 
 At the end of voting, the specified function of the external contract is called. The call passes a list of the following parameters:
 
-Question id
-Voting id
-Launch date
-Date of completion
-Voting result
-The list of voting parameters in the order in which they are indicated in the question
+* Question id
+* Voting id
+* Launch date
+* Date of completion
+* Voting result
+* The list of voting parameters in the order in which they are indicated in the question
 
 `
 ABI func
