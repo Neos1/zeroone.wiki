@@ -11,7 +11,7 @@ At the end of voting, the specified function of the external contract is called.
 `
 ABI func example
 `
-`
+
 `{`
     `"constant": true,`
     `"inputs": [`
@@ -73,4 +73,4 @@ ABI func example
     `"type": "function",`
     `"signature": "<hash(bytes4) of yourFunctionName>"`
 `},`
-```
+`
