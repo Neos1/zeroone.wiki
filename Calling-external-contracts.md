@@ -17,51 +17,49 @@ ABI func example
     "constant": true, 
 
     "inputs": [
+    REQUIRED PARAMETERS START
 
-    // REQUIRED PARAMETERS START
-
-	{
-	    "name": "questionId",
+        {
+            "name": "questionId",
             "type": "uint256"
-	},
-	{
+        },
+        {
             "name": "votingId",
-	    "type": "uint8"
-	},
-	{
-	    "name": "startBlock",
-	    "type": "uint"
-	},
-	{
-	    "name": "votingResult",
-	    "type": "uint"
-	},
+            "type": "uint8"
+        },
+        {
+            "name": "startBlock",
+            "type": "uint"
+        },
+        {
+            "name": "votingResult",
+            "type": "uint"
+        },
 
     //REQUIRED PARAMETERS END
 
     //EXAMPLE OF LIST OF VOTING PARAMETERS  
 
-	{
-	    "name": "param1",
-	    "type": "uint256"
-	},
-	{
-	    "name": "param2",
-	    "type": "address"
-	},
-	{
-	    "name": "param3",
-	    "type": "bytes4"
-	},
-	{
-	    "name": "param4",
-	    "type": "uint256[]"
-	},
-	{
-	    "name": "param5",
-	    "type": "bytes32[]"
-
-	} 
+        {
+            "name": "param1",
+            "type": "uint256"
+        },
+        {
+            "name": "param2",
+            "type": "address"
+        },
+        {
+            "name": "param3",
+            "type": "bytes4"
+        },
+        {
+            "name": "param4",
+            "type": "uint256[]"
+        },
+        {
+            "name": "param5",
+            "type": "bytes32[]"
+        } 
 
     //EXAMPLE OF LIST OF VOTING PARAMETERS END
 
