@@ -5,7 +5,6 @@ At the end of voting, the specified function of the external contract is called.
 * Question id
 * Voting id
 * Launch date
-* Date of completion
 * Voting result
 * The list of voting parameters in the order in which they are indicated in the question
 
