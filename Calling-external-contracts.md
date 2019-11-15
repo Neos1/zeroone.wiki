@@ -33,7 +33,7 @@ ABI func example
         },
         {
             "name": "votingResult",
-            "type": "uint"
+            "type": "uint" // 0 - Negative result, 1 - Positive result, 2 - No quorum
         },
 
     //REQUIRED PARAMETERS END
