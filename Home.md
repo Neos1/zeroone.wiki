@@ -25,4 +25,4 @@ Also, within the framework of work on projects related to decentralization, it i
 
 ## Main scheme
 
-
+![](https://user-images.githubusercontent.com/10712483/50479977-e38b8380-0a0b-11e9-9e66-f0321b26d929.png)
