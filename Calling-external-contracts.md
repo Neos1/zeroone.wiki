@@ -17,7 +17,8 @@ ABI func example
     "constant": true, 
 
     "inputs": [
-    REQUIRED PARAMETERS START
+
+    // REQUIRED PARAMETERS START
 
 	{
 	    "name": "questionId",
