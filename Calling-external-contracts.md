@@ -11,66 +11,73 @@ At the end of voting, the specified function of the external contract is called.
 `
 ABI func example
 `
+  
 
-`{`
-    `"constant": true,`
-    `"inputs": [`
-`// REQUIRED PARAMETERS START`
-	`{`
-	    `"name": "questionId",`
-            `"type": "uint256"`
-	`},`
-	`{`
-            `"name": "votingId",`
-	    `"type": "uint8"`
-	`},`
-	`{`
-	    `"name": "startBlock",`
-	    `"type": "uint"`
-	`},`
-	`{`
-	    `"name": "votingResult",`
-	    `"type": "uint"`
-	`},`
-`// REQUIRED PARAMETERS END`
+	{
+    "constant": true, 
 
-`// EXAMPLE OF LIST OF VOTING PARAMETERS`
-	`{`
-	    `"name": "param1",`
-	    `"type": "uint256"`
-	`},`
-	`{`
-	    `"name": "param2",`
-	    `"type": "address"`
-	`},`
-	`{`
-	    `"name": "param3",`
-	    `"type": "bytes4"`
-	`},`
-	`{`
-	    `"name": "param4",`
-	    `"type": "uint256[]"`
-	`},`
-	`{`
-	    `"name": "param5",`
-	    `"type": "bytes32[]"`
-	`}`
-`// EXAMPLE OF LIST OF VOTING PARAMETERS END`
-    `],`
-    `"name": "<yourFunctionName>",`
-    `"outputs": [`
-        `{`
-           `"name": "output1"`
-           `"type": "uint256"`
-        `},`
-        `{`
-           `"name": "output2"`
-           `"type": "bytes4"`
-        `}`
-    `],`
-    `"payable": true,`
-    `"stateMutability": "view",`
-    `"type": "function",`
-    `"signature": "<hash(bytes4) of yourFunctionName>"`
-`},`
-`
+    "inputs": [
+    REQUIRED PARAMETERS START
+
+	{
+	    "name": "questionId",
+            "type": "uint256"
+	},
+	{
+            "name": "votingId",
+	    "type": "uint8"
+	},
+	{
+	    "name": "startBlock",
+	    "type": "uint"
+	},
+	{
+	    "name": "votingResult",
+	    "type": "uint"
+	},
+
+    //REQUIRED PARAMETERS END
+
+    //EXAMPLE OF LIST OF VOTING PARAMETERS  
+
+	{
+	    "name": "param1",
+	    "type": "uint256"
+	},
+	{
+	    "name": "param2",
+	    "type": "address"
+	},
+	{
+	    "name": "param3",
+	    "type": "bytes4"
+	},
+	{
+	    "name": "param4",
+	    "type": "uint256[]"
+	},
+	{
+	    "name": "param5",
+	    "type": "bytes32[]"
+
+	} 
+
+    //EXAMPLE OF LIST OF VOTING PARAMETERS END
+
+    ],
+    "name": "<yourFunctionName>",
+    "outputs": [
+        {
+           "name": "output1"
+           "type": "uint256"
+        },
+        {
+           "name": "output2"
+           "type": "bytes4"
+        }
+    ],
+    "payable": true,
+    "stateMutability": "view",
+    "type": "function",
+    "signature": "<hash(bytes4) of yourFunctionName>"
+    },
