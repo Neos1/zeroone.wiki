@@ -10,7 +10,8 @@ At the end of voting, the specified function of the external contract is called.
 
 `
 ABI func example
-
+`
+`
 {
     "constant": true,
     "inputs": [
